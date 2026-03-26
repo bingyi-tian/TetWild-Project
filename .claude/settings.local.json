@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone:*)",
+      "Bash(apt list:*)",
+      "Bash(cd:*)",
+      "Bash(sudo apt-get:*)",
+      "Bash(mkdir:*)",
+      "Bash(cd build:*)",
+      "Bash(docker:*)",
+      "Bash(ls:*)",
+      "Bash(./TetWild --help)",
+      "Bash(/home/administrator/Paper_Recreations/tetwild/TetWild/build/TetWild cube.off cube_tet.msh --is-quiet)",
+      "Bash(chmod:*)",
+      "Bash(cat:*)"
+    ]
+  }
+}
